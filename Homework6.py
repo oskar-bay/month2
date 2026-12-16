@@ -57,12 +57,12 @@ print (mellstroy.ultimate_content())
 
 class CheckMixin:
     def live(self):
-        return f'Проверено модерацией: {super().live()}'
+        return f'Проверено модерацией:\n{super().live()}'
 
 class CheckedDonateMage(CheckMixin, DonateMage):
     pass
 
 checked_mellstroy = CheckedDonateMage()
 print(CheckedDonateMage.mro())
-print(mellstroy.live())
-print (mellstroy.ultimate_content())
+print(checked_mellstroy.live())
+print (checked_mellstroy.ultimate_content())
